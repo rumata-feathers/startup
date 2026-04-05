@@ -1,0 +1,545 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001 /* BillScannerSwipeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001; };
+		A10002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002; };
+		A10003 /* BillSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003; };
+		A10004 /* LineItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004; };
+		A10005 /* Person.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005; };
+		A10006 /* ScannerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006; };
+		A10007 /* SwipeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007; };
+		A10008 /* SummaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008; };
+		A10009 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009; };
+		A10010 /* CameraScanScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010; };
+		A10011 /* ReviewItemsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011; };
+		A10012 /* PeopleSetupScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012; };
+		A10013 /* SwipeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013; };
+		A10014 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014; };
+		A10015 /* DirectionIndicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015; };
+		A10016 /* SummaryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016; };
+		A10017 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10017; };
+		A10018 /* ReceiptParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10018; };
+		A10019 /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10019; };
+		A10020 /* Currency.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10020; };
+		A10021 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10021; };
+		A20001 /* ReceiptParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20001; };
+		A20002 /* SwipeViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20002; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C10001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ROOT;
+			proxyType = 1;
+			remoteGlobalIDString = T10001;
+			remoteInfo = BillScannerSwipe;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B10001 /* BillScannerSwipeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillScannerSwipeApp.swift; sourceTree = "<group>"; };
+		B10002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10003 /* BillSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BillSession.swift; sourceTree = "<group>"; };
+		B10004 /* LineItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineItem.swift; sourceTree = "<group>"; };
+		B10005 /* Person.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Person.swift; sourceTree = "<group>"; };
+		B10006 /* ScannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerViewModel.swift; sourceTree = "<group>"; };
+		B10007 /* SwipeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeViewModel.swift; sourceTree = "<group>"; };
+		B10008 /* SummaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryViewModel.swift; sourceTree = "<group>"; };
+		B10009 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		B10010 /* CameraScanScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraScanScreen.swift; sourceTree = "<group>"; };
+		B10011 /* ReviewItemsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewItemsScreen.swift; sourceTree = "<group>"; };
+		B10012 /* PeopleSetupScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeopleSetupScreen.swift; sourceTree = "<group>"; };
+		B10013 /* SwipeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeScreen.swift; sourceTree = "<group>"; };
+		B10014 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		B10015 /* DirectionIndicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectionIndicator.swift; sourceTree = "<group>"; };
+		B10016 /* SummaryScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryScreen.swift; sourceTree = "<group>"; };
+		B10017 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		B10018 /* ReceiptParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptParser.swift; sourceTree = "<group>"; };
+		B10019 /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
+		B10020 /* Currency.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Currency.swift; sourceTree = "<group>"; };
+		B10021 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B20001 /* ReceiptParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiptParserTests.swift; sourceTree = "<group>"; };
+		B20002 /* SwipeViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeViewModelTests.swift; sourceTree = "<group>"; };
+		P10001 /* BillScannerSwipe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BillScannerSwipe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P20001 /* BillScannerSwipeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BillScannerSwipeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ROOT = {
+			isa = PBXGroup;
+			children = (
+				G10000 /* BillScannerSwipe */,
+				G20000 /* BillScannerSwipeTests */,
+				PRODUCTS /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		PRODUCTS /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P10001 /* BillScannerSwipe.app */,
+				P20001 /* BillScannerSwipeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G10000 /* BillScannerSwipe */ = {
+			isa = PBXGroup;
+			children = (
+				G10001 /* App */,
+				G10002 /* Models */,
+				G10003 /* ViewModels */,
+				G10004 /* Views */,
+				G10005 /* Services */,
+				G10006 /* Utilities */,
+				G10007 /* Resources */,
+			);
+			path = BillScannerSwipe;
+			sourceTree = "<group>";
+		};
+		G10001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10001 /* BillScannerSwipeApp.swift */,
+				B10002 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G10002 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10003 /* BillSession.swift */,
+				B10004 /* LineItem.swift */,
+				B10005 /* Person.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G10003 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				B10006 /* ScannerViewModel.swift */,
+				B10007 /* SwipeViewModel.swift */,
+				B10008 /* SummaryViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		G10004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				G10041 /* Home */,
+				G10042 /* Scanner */,
+				G10043 /* Setup */,
+				G10044 /* Swipe */,
+				G10045 /* Summary */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G10041 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B10009 /* HomeScreen.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		G10042 /* Scanner */ = {
+			isa = PBXGroup;
+			children = (
+				B10010 /* CameraScanScreen.swift */,
+				B10011 /* ReviewItemsScreen.swift */,
+			);
+			path = Scanner;
+			sourceTree = "<group>";
+		};
+		G10043 /* Setup */ = {
+			isa = PBXGroup;
+			children = (
+				B10012 /* PeopleSetupScreen.swift */,
+			);
+			path = Setup;
+			sourceTree = "<group>";
+		};
+		G10044 /* Swipe */ = {
+			isa = PBXGroup;
+			children = (
+				B10013 /* SwipeScreen.swift */,
+				B10014 /* CardView.swift */,
+				B10015 /* DirectionIndicator.swift */,
+			);
+			path = Swipe;
+			sourceTree = "<group>";
+		};
+		G10045 /* Summary */ = {
+			isa = PBXGroup;
+			children = (
+				B10016 /* SummaryScreen.swift */,
+			);
+			path = Summary;
+			sourceTree = "<group>";
+		};
+		G10005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10017 /* OCRService.swift */,
+				B10018 /* ReceiptParser.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G10006 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B10019 /* Color+Extensions.swift */,
+				B10020 /* Currency.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		G10007 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B10021 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		G20000 /* BillScannerSwipeTests */ = {
+			isa = PBXGroup;
+			children = (
+				B20001 /* ReceiptParserTests.swift */,
+				B20002 /* SwipeViewModelTests.swift */,
+			);
+			path = BillScannerSwipeTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10001 /* BillScannerSwipe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = X10001;
+			buildPhases = (
+				S10001 /* Sources */,
+				F10001 /* Frameworks */,
+				R10001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BillScannerSwipe;
+			productName = BillScannerSwipe;
+			productReference = P10001;
+			productType = "com.apple.product-type.application";
+		};
+		T20001 /* BillScannerSwipeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = X20001;
+			buildPhases = (
+				S20001 /* Sources */,
+				F20001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D20001 /* PBXTargetDependency */,
+			);
+			name = BillScannerSwipeTests;
+			productName = BillScannerSwipeTests;
+			productReference = P20001;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PROJECT = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					T10001 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					T20001 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = T10001;
+					};
+				};
+			};
+			buildConfigurationList = XPROJECT;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ROOT;
+			productRefGroup = PRODUCTS;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10001 /* BillScannerSwipe */,
+				T20001 /* BillScannerSwipeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10021 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001 /* BillScannerSwipeApp.swift in Sources */,
+				A10002 /* ContentView.swift in Sources */,
+				A10003 /* BillSession.swift in Sources */,
+				A10004 /* LineItem.swift in Sources */,
+				A10005 /* Person.swift in Sources */,
+				A10006 /* ScannerViewModel.swift in Sources */,
+				A10007 /* SwipeViewModel.swift in Sources */,
+				A10008 /* SummaryViewModel.swift in Sources */,
+				A10009 /* HomeScreen.swift in Sources */,
+				A10010 /* CameraScanScreen.swift in Sources */,
+				A10011 /* ReviewItemsScreen.swift in Sources */,
+				A10012 /* PeopleSetupScreen.swift in Sources */,
+				A10013 /* SwipeScreen.swift in Sources */,
+				A10014 /* CardView.swift in Sources */,
+				A10015 /* DirectionIndicator.swift in Sources */,
+				A10016 /* SummaryScreen.swift in Sources */,
+				A10017 /* OCRService.swift in Sources */,
+				A10018 /* ReceiptParser.swift in Sources */,
+				A10019 /* Color+Extensions.swift in Sources */,
+				A10020 /* Currency.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S20001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20001 /* ReceiptParserTests.swift in Sources */,
+				A20002 /* SwipeViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D20001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T10001;
+			targetProxy = C10001;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DBGPROJECT /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		RELPROJECT /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DBG10001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access to scan your bills and receipts.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.billscannerswipe.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		REL10001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access to scan your bills and receipts.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.billscannerswipe.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DBG20001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.billscannerswipe.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BillScannerSwipe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BillScannerSwipe";
+			};
+			name = Debug;
+		};
+		REL20001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.billscannerswipe.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BillScannerSwipe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BillScannerSwipe";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		XPROJECT /* Build configuration list for PBXProject "BillScannerSwipe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBGPROJECT /* Debug */,
+				RELPROJECT /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		X10001 /* Build configuration list for PBXNativeTarget "BillScannerSwipe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBG10001 /* Debug */,
+				REL10001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		X20001 /* Build configuration list for PBXNativeTarget "BillScannerSwipeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBG20001 /* Debug */,
+				REL20001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = PROJECT;
+}
